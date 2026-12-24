@@ -1,0 +1,23 @@
+# Core Deep Learning & Neural Networks
+tensorflow>=2.21.0
+keras>=3.15.0
+
+# Computer Vision
+opencv-python>=5.0.0.93
+
+# Pretrained Transformers & Backend
+transformers>=5.27.1
+torch>=2.14.1
+
+# Data Manipulation & Preprocessing
+pandas>=2.3.3
+numpy>=2.3.5
+scikit-learn>=1.8.0
+
+# Visualization
+matplotlib>=3.11.1
+seaborn>=0.13.2
+
+# Notebook Execution
+ipykernel>=6.31.0
+jupyter>=1.1.1
