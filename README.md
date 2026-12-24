@@ -84,8 +84,8 @@ EXAM PROJECT/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/deep-learning-practical-exam-set-a.git
-   cd deep-learning-practical-exam-set-a
+   git clone https://github.com/JATINKUMAR2005/Deep-Learning-Practical-Exam-Set-A.git
+   cd Deep-Learning-Practical-Exam-Set-A
    ```
 
 2. **Create a virtual environment & install dependencies**
